@@ -84,6 +84,7 @@ Formado em **Análise e Desenvolvimento de Sistemas (UniFavip Wyden)**, focado n
 | **iPod Photo Extractor** | App Web 100% client-side + CLI Python para decodificação binária RGB565 (`.ithmb` iPod Nano 6G) com upscale 2x e exportação PNG/ZIP | `React` `Vite` `Tailwind CSS` `Canvas` `JSZip` `Python 3` `Pillow` | [Demo](https://mirosmaroliveira.github.io/ipod-photo-extractor/) · [Código](https://github.com/MirosmarOliveira/ipod-photo-extractor) |
 | **Source Control GitHub & Bitbucket** | Extensão para VS Code centralizando commit, push e sincronização simultânea entre GitHub e Bitbucket | `TypeScript` `Node.js` `VS Code API` `Webpack` `ESLint` | [Código](https://github.com/MirosmarOliveira/sourcecontrolgithubandbitbucket) |
 | **Antigravity Bridge** | Add-on Python com servidor TCP local (porta 9998) para automação remota de cenas 3D no Blender por IA | `Python 3` `Sockets TCP` `Blender API` | [Código](https://github.com/MirosmarOliveira/antigravity_bridge) |
+| **AutoHomeClient** | Mod client-side em Java 21 (Fabric 1.21.10) com detecção de teleporte, comandos Brigadier, HUD customizado e testes unitários JUnit 5 | `Java 21` `Gradle` `Fabric API` `JUnit 5` | [Código](https://github.com/MirosmarOliveira/AutoHomeClient) |
 | **Portfólio Pessoal** | SPA bilíngue (PT-BR/EN) responsiva com tema claro/escuro, animações Framer Motion e deploy no GitHub Pages | `React 19` `Vite` `Tailwind CSS` `Shadcn UI` `Framer Motion` | [Demo](https://mirosmaroliveira.github.io/me/) · [Código](https://github.com/MirosmarOliveira/me) |
 
 ---
