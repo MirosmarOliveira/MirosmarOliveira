@@ -36,6 +36,8 @@ Formado em **Análise e Desenvolvimento de Sistemas (UniFavip Wyden)**, focado n
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
   <img src="https://img.shields.io/badge/Hibernate%20%2F%20JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle"/>
+  <img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5"/>
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
@@ -79,12 +81,13 @@ Formado em **Análise e Desenvolvimento de Sistemas (UniFavip Wyden)**, focado n
 | :--- | :--- | :--- | :--- |
 | **Vertente Shop** | Plataforma completa de e-commerce em atacado e painel administrativo *(fase final de lançamento)* | `Java 21` `Spring Boot 3` `Spring Security` `JWT` `MariaDB` `React` `TypeScript` `Cloudinary` | [Acessar](https://shop.vertenteimpulso.com.br/) · 🔒 *Repo privado* |
 | **Vertente Impulso** | Plataforma comercial de prestação de serviços de desenvolvimento web e soluções digitais | `React` `TypeScript` `Vite` `Tailwind CSS` `Oracle Cloud (OCI)` | [Acessar](https://vertenteimpulso.com.br/) · 🔒 *Repo privado* |
+| **AutoHomeLicenseAPI** | API RESTful de licenciamento em Java 21 + Spring Boot 3 com JWT, BCrypt, planos, vínculo por UUID, `heartbeat` e filtro `X-AH-Token` | `Java 21` `Spring Boot 3` `Spring Security` `JWT` `MariaDB` `Maven` | [Código](https://github.com/MirosmarOliveira/AutoHomeLicenseAPI) |
+| **AutoHomeClient** | Mod client-side em Java 21 (Fabric 1.21.10) integrado à API de licenças, com detecção de teleporte, comandos Brigadier, HUD e testes JUnit 5 | `Java 21` `Gradle` `Fabric API` `JUnit 5` | [Código](https://github.com/MirosmarOliveira/AutoHomeClient) |
 | **LineageApi** | API RESTful de gerenciamento de contas em arquitetura em camadas (`Controller/Service/Repository/DTO`) | `Java` `Spring Boot` `Spring Data JPA` `Hibernate` `MySQL` `Maven` | [Código](https://github.com/MirosmarOliveira/LineageApi) |
 | **Gerador de Links WhatsApp** | Ferramenta web de vendas para gerar links `wa.me` e mensagens formatadas com `LocalStorage` e modo escuro | `JavaScript` `HTML5` `CSS3` `Tailwind CSS` `Netlify` | [Demo](https://mirosmaroliveirawalink.netlify.app/) · [Código](https://github.com/MirosmarOliveira/gerador) |
 | **iPod Photo Extractor** | App Web 100% client-side + CLI Python para decodificação binária RGB565 (`.ithmb` iPod Nano 6G) com upscale 2x e exportação PNG/ZIP | `React` `Vite` `Tailwind CSS` `Canvas` `JSZip` `Python 3` `Pillow` | [Demo](https://mirosmaroliveira.github.io/ipod-photo-extractor/) · [Código](https://github.com/MirosmarOliveira/ipod-photo-extractor) |
 | **Source Control GitHub & Bitbucket** | Extensão para VS Code centralizando commit, push e sincronização simultânea entre GitHub e Bitbucket | `TypeScript` `Node.js` `VS Code API` `Webpack` `ESLint` | [Código](https://github.com/MirosmarOliveira/sourcecontrolgithubandbitbucket) |
 | **Antigravity Bridge** | Add-on Python com servidor TCP local (porta 9998) para automação remota de cenas 3D no Blender por IA | `Python 3` `Sockets TCP` `Blender API` | [Código](https://github.com/MirosmarOliveira/antigravity_bridge) |
-| **AutoHomeClient** | Mod client-side em Java 21 (Fabric 1.21.10) com detecção de teleporte, comandos Brigadier, HUD customizado e testes unitários JUnit 5 | `Java 21` `Gradle` `Fabric API` `JUnit 5` | [Código](https://github.com/MirosmarOliveira/AutoHomeClient) |
 | **Portfólio Pessoal** | SPA bilíngue (PT-BR/EN) responsiva com tema claro/escuro, animações Framer Motion e deploy no GitHub Pages | `React 19` `Vite` `Tailwind CSS` `Shadcn UI` `Framer Motion` | [Demo](https://mirosmaroliveira.github.io/me/) · [Código](https://github.com/MirosmarOliveira/me) |
 
 ---
